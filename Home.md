@@ -1,7 +1,7 @@
 # Welcome to the ResilientDB wiki!
 This page will guide you through ResilientDB. This document is the one-stop location to know about the modules and implementations of ResilientDB without even going through the codebase. Enjoy!
 
-For more information visit us at <a href='resilientdb.com'>resilientdb.com</a>
+For more information visit us at <a href='resilientdb.com'>https://www.resilientdb.com</a>
 
 ### Contents
 * Getting Started
