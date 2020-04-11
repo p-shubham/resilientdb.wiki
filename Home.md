@@ -1,5 +1,8 @@
 # Welcome to the ResilientDB wiki!
-This page will guide you through ResilientDB for the open community. This document is your one-stop location to know about the modules and implementations of ResilientDB without even going through the codebase. Enjoy!
+This page will guide you through ResilientDB. This document is the one-stop location to know about the modules and implementations of ResilientDB without even going through the codebase. Enjoy!
+
+For more information visit us at `resilientdb.com`
+
 ### Contents
 * Getting Started
 * Set up your environment
