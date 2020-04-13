@@ -4,8 +4,8 @@ This page will guide you through ResilientDB. This document is the one-stop loca
 For more information visit us at <a href='https://resilientdb.com/'>resilientdb.com</a>
 
 ### Contents
-* Getting Started
 * Set up your environment
+* Getting Started
 * Modules
 * Roadmap and Current Status
 * We need your contribution!
@@ -21,4 +21,5 @@ For first time users, we recommend trying ResilientDB with Docker containers. To
 In a real environment, ResilientDB can be compiled and executed by:
 1. In the `./path-to-resilientDB` (where ResilientDB is cloned), execute following bash command to untar the dependencies: 
 `cd deps && \ls | xargs -i tar -xvf {} && cd ..`
-2. In the `./path-to-resilientDB` run `make` on the terminal to compile. Post compilation, <b>rundb</b> and <b>runcl</b> executables are available. <br>Here, <b>rundb</b> is used to initialize the backup replicas and <b>runcl</b> executable is used to initialize the clients.
+2. In the `./path-to-resilientDB` run `make` on the terminal to compile. Post compilation, <b>rundb</b> and <b>runcl</b> executables are available. 
+3. Here, <b>rundb</b> is used to initialize the backup replicas and the <b>runcl</b> executable is used to initialize the clients.
