@@ -18,7 +18,8 @@ For more information visit us at <a href='https://resilientdb.com/'>resilientdb.
 For first time users, we recommend trying ResilientDB with Docker containers. To run ResilientDB with Docker, the following dependencies must be installed:
 * docker
 * docker-compose
-In a real environment, ResilientDB can be compiled and executed by: <br>
+In a real environment, ResilientDB can be compiled and executed by:
+
 1. In the `~/path-to-resilientDB` (directoty where ResilientDB is cloned), execute following bash command to untar the dependencies: <br> <br>
 `cd deps && \ls | xargs -i tar -xvf {} && cd ..`
 <br>
