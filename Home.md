@@ -13,7 +13,7 @@ For more information visit us at <a href='https://resilientdb.com/'>resilientdb.
 * About us
 
 ***
-### Getting Started
+### Set up your Environment
 ***
 For first time users, we recommend trying ResilientDB with Docker containers. To run ResilientDB with Docker, the following dependencies must be installed:
 * docker
