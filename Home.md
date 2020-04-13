@@ -11,3 +11,8 @@ For more information visit us at <a href='https://resilientdb.com/'>resilientdb.
 * We need your contribution!
 * Future Work
 * About us
+
+***
+Getting Started
+***
+Although ResilientDB is developed to support high throughput blockchains in real-world, We recommend trying ResilientDB with Docker.
