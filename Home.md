@@ -6,6 +6,15 @@ For more information visit us at <a href='https://resilientdb.com/'>resilientdb.
 ### Contents
 * Set up your environment
 * Getting Started
+  * Configuration Parameters
+  * 
+  * 
+  * 
+  * 
+  * 
+  * 
+  * 
+  * 
 * Modules
 * Roadmap and Current Status
 * We need your contribution!
