@@ -1,6 +1,3 @@
-***
-### Modules
-***
 Here we go over ResilientDB codebase and discuss different components of ResilientDB. As ResilientDB GitHub page provides different ways to compile and execute the code, we skip discussing those steps. 
 
 Once you have compiled the code, you will see two executables rundb and runcl. The former executable is deployed at servers while the later is used to run the client code. The starting point for rundb is main.cpp which is located in the system directory. Similarly, the starting point for runcl is client_main.cpp. 
@@ -18,3 +15,5 @@ config.h also includes parameters that state the time to warmup (WARMUP_TIMER) a
 `while(!simulation->is_done())`<br>
 This condition only checks if the time specified by the DONE_TIMER has not expired. When the timer expires, then a summary of the results is outputted on the terminal. Note that ResilientDB provides summaries for each client and replica. At replicas, this summary includes a variable tput, which specifies the throughput - transactions executed per second at this replica. There are several other interesting variables in the summary. For more information on these variables have a look at statistics/stats.h.
 ![ResilientDB](https://gupta-suyash.github.io/blogs/resilientdb.png)
+
+##Key Exchange
