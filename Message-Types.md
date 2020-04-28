@@ -1,0 +1,3 @@
+#### Message Types
+
+In ResilientDB, communication among replicas and clients occurs through messages. In fact message is such a core entity that we provide a separate Message class, in file transport/message.h, to create and define new message types. This base class includes several fields and functions that helps exchange information among replicas and clients. Any new message type that you want to declare should typically inherit this base class. Further, in file system/global.h, we include an enum RemReqType that eases identifying the type of message. Hence, each new message should have an entry in this enum. 
