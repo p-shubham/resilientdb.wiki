@@ -1,0 +1,5 @@
+#### Execute Thread
+
+Despite the existence of a large number of queues for the Execute thread, we ensure that the execute thread always knows the next queue to dequeue. On receiving an ExecuteMessage, the execute thread calls the process_execute_msg() function in system/worker_thread.cpp. It executes all the transactions, commits their results, adds a block to the chain and sends a response to the client (message of type ClientResponseMessage). 
+
+Periodically, the execute thread also creates and sends checkpoints of type CheckpointMessage to all the other replicas. For the CheckpointMessage, we set the transaction identifier to the Maximum transaction identifier in a batch -4. For example, if the batch size is 100, the txn_id for the corresponding ExecuteMessage messages would be 95, 195, 295, and so on.
