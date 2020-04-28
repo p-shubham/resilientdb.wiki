@@ -1,0 +1,3 @@
+#### Checkpoint Thread
+
+The checkpoint thread is responsible for collecting all the incoming CheckpointMessage messages. Once the checkpoint thread receives 2f+1 such messages, it considers all the transactions until that checkpoint stable and releases the memory held by those transaction managers. It is possible that execute thread is lagging behind other threads. In other words, although the system has reached a checkpoint for transactions up to 500, the execute thread has only concluded executing 200 transactions. In such a case, those transaction managers should not be deleted. Hence, the checkpoint thread undergoes a more involved condition before releasing any transaction manager.
