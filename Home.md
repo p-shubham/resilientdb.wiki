@@ -4,7 +4,7 @@ This page will guide you through ResilientDB. This document is the one-stop loca
 For more information visit us at <a href='https://resilientdb.com/'>resilientdb.com</a>
 
 ### Contents
-* Set up your environment
+* [Set up your Environment](https://github.com/p-shubham/resilientdb/wiki#set-up-your-environment)
 * Modules
   * [Configuration Parameters](https://github.com/p-shubham/resilientdb/wiki/Configuration-Parameters)
   * [Key Exchange](https://github.com/p-shubham/resilientdb/wiki/Key-Exchange)
